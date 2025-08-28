@@ -1,0 +1,3 @@
+# Qual a diferença entre biblioteca e framework?
+
+    A principal diferença entre bibliotecas e frameworks é que as bibliotecas são usadas para realizar tarefas específicas, enquanto os frameworks fornecem uma estrutura para o desenvolvimento de um projeto completo. As bibliotecas são usadas como ferramentas para ajudar a construir o projeto, enquanto os frameworks são usados como um esqueleto para o projeto.
